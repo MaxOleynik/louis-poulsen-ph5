@@ -1,0 +1,28 @@
+# Автоопределение текстовых файлов: в репозитории всегда LF,
+# в рабочей копии — как удобно текущей ОС (на Windows будет CRLF)
+* text=auto
+
+# Явно указать LF для файлов, где CRLF опасен
+*.sh            text eol=lf
+*.bat           text eol=crlf
+*.cmd           text eol=crlf
+
+# Типичные текстовые файлы проекта
+*.js            text
+*.ts            text
+*.html          text
+*.css           text
+*.json          text
+*.md            text
+*.py            text
+
+# Картинки и бинарники — никогда не конвертировать
+*.png           binary
+*.jpg           binary
+*.gif           binary
+*.ico           binary
+*.woff          binary
+*.woff2         binary
+*.ttf           binary
+*.pdf           binary
+*.zip           binary
